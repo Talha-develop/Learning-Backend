@@ -9,7 +9,7 @@ const inventory = [
     {   
         "name": "Iron Sword",
         "type": "weapon",
-        "damage": 15,
+        "effect": " +15 Attack", 
         "price": 50
     }
 ];
